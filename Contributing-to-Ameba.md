@@ -136,18 +136,16 @@ Pull requests on GitHub have to meet the following requirements to keep the code
 
 See the example here:
 
-    Update early access SDK 3.0.9-build20210408
+    Update SDK 2.0.10 – 2021/03/04
 
+    Patch update:
+    - 2021/06/17
+    - Update wlan lib and related lib
     Feature:
-    - support board RTL8720DN_BW16
-    - update Eink lib
-    API Updates:
-    - pre support Microsoft Azure IoT cloud
-    -- enable "strnlen" from rom
-    -- add "#define yield" for compilation
-    - update SPI, I2C, Fatfs, Audiocodec and UART for RTL8720DN_BW16
+    - Update SDK structure
+    - Update wlan lib and related lib
+    - Minor bug fix
     Misc:
-    - add RTL8720DN_BW16 frizting folder
-
+    - Add offline SDK patch installation tools
 
 If commits do not follow the above guidelines, we may request that you modify the commit history (often to add more details to address *what* and *why* rather than *how* ).
